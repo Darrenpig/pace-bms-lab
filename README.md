@@ -2,6 +2,10 @@
 
 沛城（PACE）低压储能 BMS 的协议研究、帧编解码工具和一个可运行的 BMS 模拟器。
 
+**English:** a community toolkit for PACE (Peicheng) low-voltage BMS — an ASCII frame codec,
+a PTY-based battery simulator, and a field report on protocol coverage of `ems_simulate`.
+No vendor code or firmware is included.
+
 > 本项目是社区逆向与联调实践的整理，**非沛城官方项目**。协议细节来自公开的开源工具与实机抓包，
 > 上线前请用真实电池复核；所有写参数操作都有风险。
 
